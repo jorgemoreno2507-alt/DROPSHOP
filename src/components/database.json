@@ -1,0 +1,135 @@
+{
+  "users": [
+    {
+      "id": "u1",
+      "name": "Jorge Admin",
+      "email": "admin@dropshop.com",
+      "password": "admin123",
+      "role": "admin",
+      "status": "active",
+      "createdAt": "2026-06-28T12:00:00Z"
+    },
+    {
+      "id": "u2",
+      "name": "Ana Gerente",
+      "email": "manager@dropshop.com",
+      "password": "manager123",
+      "role": "manager",
+      "status": "active",
+      "createdAt": "2026-06-28T12:15:00Z"
+    },
+    {
+      "id": "u3",
+      "name": "Carlos Cliente",
+      "email": "user@dropshop.com",
+      "password": "user123",
+      "role": "user",
+      "status": "active",
+      "createdAt": "2026-06-28T12:30:00Z"
+    },
+    {
+      "id": "u4",
+      "name": "Pedro Bloqueado",
+      "email": "pedro@dropshop.com",
+      "password": "password123",
+      "role": "user",
+      "status": "blocked",
+      "createdAt": "2026-06-28T13:00:00Z"
+    }
+  ],
+  "products": [
+    {
+      "id": "p1",
+      "name": "Lenovo Legion Slim 5 Gen 8",
+      "category": "computadores",
+      "price": 850000,
+      "image": "https://images.unsplash.com/photo-1603302576837-37561b2e2302?auto=format&fit=crop&q=80&w=600",
+      "description": "AMD Ryzen 7, 16GB RAM, 512GB SSD, RTX 4060, Tela 16\" WQXGA 165Hz.",
+      "featured": true,
+      "stock": 8
+    },
+    {
+      "id": "p2",
+      "name": "iPhone 15 Pro Max 256GB",
+      "category": "smartphones",
+      "price": 1200000,
+      "image": "https://images.unsplash.com/photo-1695048133142-1a20484d2569?auto=format&fit=crop&q=80&w=600",
+      "description": "Titânio Natural, Câmera de 48MP, Tela Super Retina XDR de 6.7 polegadas.",
+      "featured": true,
+      "stock": 12
+    },
+    {
+      "id": "p3",
+      "name": "Headset Gamer Razer BlackShark V2 Pro",
+      "category": "acessorios",
+      "price": 145000,
+      "image": "https://images.unsplash.com/photo-1618384887929-16ec33fab9ef?auto=format&fit=crop&q=80&w=600",
+      "description": "Conexão sem fio de alta velocidade, Áudio espacial THX, Microfone supercardioide.",
+      "featured": true,
+      "stock": 25
+    },
+    {
+      "id": "p4",
+      "name": "MacBook Air 13\" Chip M2 8GB/256GB",
+      "category": "computadores",
+      "price": 980000,
+      "image": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&q=80&w=600",
+      "description": "CPU de 8 núcleos, GPU de 8 núcleos, Teclado retroiluminado, Cinza Espacial.",
+      "featured": false,
+      "stock": 5
+    },
+    {
+      "id": "p5",
+      "name": "Samsung Galaxy S24 Ultra 512GB",
+      "category": "smartphones",
+      "price": 1150000,
+      "image": "https://images.unsplash.com/photo-1610945265064-0e34e5519bbf?auto=format&fit=crop&q=80&w=600",
+      "description": "Processador Snapdragon 8 Gen 3, Câmera Quad de 200MP, S Pen integrada.",
+      "featured": false,
+      "stock": 15
+    },
+    {
+      "id": "p6",
+      "name": "Teclado Mecânico Customizado Keychron Q1",
+      "category": "acessorios",
+      "price": 185000,
+      "image": "https://images.unsplash.com/photo-1587829741301-dc798b83add3?auto=format&fit=crop&q=80&w=600",
+      "description": "Layout 75%, corpo em alumínio CNC, switches Gateron G Pro Brown, hot-swappable.",
+      "featured": true,
+      "stock": 10
+    }
+  ],
+  "logs": [
+    {
+      "id": "l1",
+      "userId": "u1",
+      "userName": "Jorge Admin",
+      "email": "admin@dropshop.com",
+      "action": "Login",
+      "status": "success",
+      "ip": "192.168.1.100",
+      "timestamp": "2026-06-28T12:00:00Z"
+    },
+    {
+      "id": "l2",
+      "userId": "u2",
+      "userName": "Ana Gerente",
+      "email": "manager@dropshop.com",
+      "action": "Login",
+      "status": "success",
+      "ip": "192.168.1.105",
+      "timestamp": "2026-06-28T12:15:00Z"
+    },
+    {
+      "id": "l3",
+      "userId": "u4",
+      "userName": "Pedro Bloqueado",
+      "email": "pedro@dropshop.com",
+      "action": "Login",
+      "status": "failed (blocked)",
+      "ip": "192.168.1.210",
+      "timestamp": "2026-06-28T13:02:00Z"
+    }
+  ],
+  "orders": []
+}

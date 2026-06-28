@@ -1,0 +1,6 @@
+{
+  "name": "DROPSHOP",
+  "description": "Uma plataforma e-commerce de tecnologia com login, cadastro, gerenciador de usuários e painel administrativo completo, incluindo códigos em PHP e MySQL para fins acadêmicos.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
